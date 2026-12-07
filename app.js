@@ -1,6 +1,6 @@
 const monthly = {
-  labels: ["25-04", "25-05", "25-06", "25-10", "25-11", "25-12", "26-01", "26-02", "26-03", "26-04", "26-05", "26-06", "26-07", "26-08", "26-09", "26-10", "26-11", "26-12"],
-  values: [57, 3542, 307, 940, 24, 20003, 74, 683, 27, 101, 396, 5284, 591, 4493, 4019, 447, 827, 3],
+  labels: ["25-04", "25-05", "25-06", "25-07", "25-10", "25-11", "25-12", "26-01", "26-02", "26-03", "26-04", "26-05", "26-06", "26-07", "26-08", "26-09", "26-10", "26-11", "26-12"],
+  values: [57, 3599, 378, 42, 940, 1576, 20005, 1156, 683, 27, 101, 920, 5528, 592, 4766, 7984, 1446, 830, 11],
 };
 
 const flavors = [
@@ -80,7 +80,7 @@ function drawTrendChart() {
       <polygon class="trend-area" points="${area}"></polygon>
       <polyline class="trend-line" points="${points}"></polyline>
       ${monthly.values.map((value, index) => `
-        <circle class="trend-point" cx="${x(index)}" cy="${y(value)}" r="${index === 5 ? 5 : 3.5}">
+        <circle class="trend-point" cx="${x(index)}" cy="${y(value)}" r="${index === 6 ? 5 : 3.5}">
           <title>${monthly.labels[index]}：${value.toLocaleString()} 次互动</title>
         </circle>
         <text class="chart-label" x="${x(index)}" y="${height - 10}" text-anchor="middle">${monthly.labels[index]}</text>
@@ -91,9 +91,9 @@ function drawTrendChart() {
 
 function drawSentiment() {
   const data = [
-    { label: "负面", value: 12, color: "#b42318" },
-    { label: "正面", value: 79, color: "#315d4b" },
-    { label: "中性/其他", value: 45, color: "#a9aaa4" },
+    { label: "负面", value: 13, color: "#b42318" },
+    { label: "正面", value: 96, color: "#315d4b" },
+    { label: "中性/其他", value: 55, color: "#a9aaa4" },
   ];
   const total = data.reduce((sum, item) => sum + item.value, 0);
   let cursor = 0;
