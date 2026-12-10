@@ -1,6 +1,6 @@
 const monthly = {
   labels: ["25-04", "25-05", "25-06", "25-07", "25-10", "25-11", "25-12", "26-01", "26-02", "26-03", "26-04", "26-05", "26-06", "26-07", "26-08", "26-09", "26-10", "26-11", "26-12"],
-  values: [57, 3599, 378, 42, 940, 1576, 20005, 1156, 683, 27, 101, 920, 5528, 592, 4766, 7984, 1446, 830, 11],
+  values: [57, 3599, 378, 42, 940, 1576, 20005, 1156, 683, 27, 101, 920, 5528, 592, 4766, 7984, 1446, 830, 18],
 };
 
 const flavors = [
@@ -92,8 +92,8 @@ function drawTrendChart() {
 function drawSentiment() {
   const data = [
     { label: "负面", value: 13, color: "#b42318" },
-    { label: "正面", value: 96, color: "#315d4b" },
-    { label: "中性/其他", value: 55, color: "#a9aaa4" },
+    { label: "正面", value: 98, color: "#315d4b" },
+    { label: "中性/其他", value: 57, color: "#a9aaa4" },
   ];
   const total = data.reduce((sum, item) => sum + item.value, 0);
   let cursor = 0;
